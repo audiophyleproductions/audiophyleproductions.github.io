@@ -1,4 +1,3 @@
-# audiophyleproductions.github.io
 # Privacy Policy for DnD Dice
 
 **Last Updated:** 23 June 2026
