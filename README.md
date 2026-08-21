@@ -8,6 +8,10 @@ AppSock (“AppSock”, “we”, “us” or “our”) develops and publishes 
 This Privacy Policy applies generally to applications and services published under the AppSock developer name (“Apps”), unless a particular App provides a separate privacy notice.
 
 Important: Different AppSock Apps provide different features and use different services. Accordingly, not every type of information, technology, third-party service or processing activity described in this Privacy Policy applies to every App. References to information that “may” be collected, processed or shared apply only where the relevant App, feature or service requires it.
+
+TL:DR - AppSock doesnt collect any data from you or your device that isnt absolutley necessary for our app to function. We have a strong belief that data security is of utmost importance so we actively avoid collecting data about you! We can't control the digital overlords so whatever you choose to share, you do so at your own risk.
+
+
 1. Information We May Collect
 Depending on the App and the features you choose to use, AppSock or service providers used by an App may process information including the categories described below.
 
